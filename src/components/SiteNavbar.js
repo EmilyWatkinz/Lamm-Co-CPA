@@ -32,9 +32,8 @@ function SiteNavbar({ blogTo = '/blog' }) {
   return (
     <nav className="navbar">
       <div className="nav-logo-group">
-        <img src="/Lamm+-+Co+LOGO-162w.webp" alt="Lamm & Company Logo" className="nav-logo-img" />
-        <Link to="/" className="nav-logo-text" style={{ textDecoration: 'none' }} onClick={closeMenu}>
-          Lamm & Company
+        <Link to="/" className="nav-logo-link" onClick={closeMenu}>
+          <img src="/Logo_lammnew.jpg" alt="Lamm & Company CPA" className="nav-logo-img" />
         </Link>
       </div>
 
