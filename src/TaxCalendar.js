@@ -13,8 +13,8 @@ const months = [
 				text: ' - Fourth Quarter estimated tax payment (Form 1040 - ES, 2025 Tax Year).',
 			},
 			{
-				bold: '2026 Note:',
-				text: ' Standard Jan. 31 deadlines for W-2s, 1099s, and annual payroll forms are observed on Monday, February 2nd, 2026',
+				bold: '2027 Note:',
+				text: ' Standard Jan. 31 deadlines for W-2s, 1099s, and annual payroll forms are observed on Monday, February 2nd, 2027',
 			},
 		],
 	},
@@ -23,7 +23,7 @@ const months = [
 		highlights: [
 			{
 				bold: 'Feb 2',
-				text: ' - Forms W-2 to employees and SSA (extended 2026 deadline)',
+				text: ' - Forms W-2 to employees and SSA (extended 2027 deadline)',
 			},
 			{
 				bold: 'Feb 2',
@@ -48,7 +48,7 @@ const months = [
 			},
 			{
 				bold: 'March 16',
-				text: ' - Final day to file Form 2553 to elect S-Coporation status for 2026.',
+				text: ' - Final day to file Form 2553 to elect S-Coporation status for 2027.',
 			},
 			{
 				bold: 'March 16',
@@ -92,7 +92,7 @@ const months = [
 		highlights: [
 			{
 				bold: 'June 15',
-				text: ' - Second estimated tax payment for 2026 (Q2)',
+				text: ' - Second estimated tax payment for 2027 (Q2)',
 			},
 		],
 	},
@@ -103,7 +103,7 @@ const months = [
 		highlights: [
 			{
 				bold: 'Sept 15',
-				text: ' - Third estimated tax payment fo 2026 (Q3)',
+				text: ' - Third estimated tax payment fo 2027 (Q3)',
 			},
 			{
 				bold: 'Sept 15',
@@ -139,7 +139,7 @@ const months = [
 		highlights: [
 			{
 				bold: 'Dec 31',
-				text: ' - Required minimum distribution (RMD) for 2026 tax year',
+				text: ' - Required minimum distribution (RMD) for 2027 tax year',
 			},
 		],
 	},
@@ -206,7 +206,7 @@ function TaxCalendar() {
 					/>
 				</section>
 
-				<div className="calendar-year">Tax Year 2026</div>
+				<div className="calendar-year">Tax Year 2027</div>
 
 				<section className="calendar-grid" aria-label="Tax calendar by month">
 					{months.map(({ month, highlights }) => (

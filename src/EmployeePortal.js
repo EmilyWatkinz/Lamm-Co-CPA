@@ -193,12 +193,11 @@ function EmployeePortal() {
                   className="employment-team-image"
                 />
 
-                <a
-                  href="mailto:lcolligan@lammcocpa.com?subject=Employment%20Application&body=Hello%20Lamm%20%26%20Company%2C%0D%0A%0D%0AI%20would%20like%20to%20apply%20for%20an%20open%20position.%20Please%20let%20me%20know%20what%20opportunities%20are%20available.%0D%0A%0D%0AThank%20you%2C%0D%0A"
-                  className="employee-hiring-link"
-                >
-                  We&apos;re Hiring
-                </a>
+                <div className="employment-action-links">
+                  <Link to="/job-openings" className="employee-hiring-link employee-explore-link">
+                    Explore Openings
+                  </Link>
+                </div>
               </div>
             </div>
           </div>

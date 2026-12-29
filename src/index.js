@@ -16,13 +16,16 @@ import Reviews from './Reviews';
 import TaxCalendar from './TaxCalendar';
 import Locations from './Locations';
 import EmployeePortal from './EmployeePortal';
+import JobOpenings from './JobOpenings';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Seo from './Seo';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
     <BrowserRouter>
+      <Seo />
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/about" element={<About />} />
@@ -39,6 +42,7 @@ root.render(
         <Route path="/tax-calendar" element={<TaxCalendar />} />
         <Route path="/locations" element={<Locations />} />
         <Route path="/employee-portal" element={<EmployeePortal />} />
+        <Route path="/job-openings" element={<JobOpenings />} />
       </Routes>
     </BrowserRouter>
   </React.StrictMode>

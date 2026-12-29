@@ -844,6 +844,142 @@ html, body {
   margin-top: 1.5rem;
 }
 
+.job-openings-main {
+  max-width: 1000px;
+  margin: 2.5rem auto 2rem;
+  padding: 0 1.25rem 2rem;
+}
+
+.job-openings-hero {
+  background: linear-gradient(135deg, rgba(144, 12, 63, 0.96), rgba(116, 12, 49, 0.96));
+  color: #fff;
+  border-radius: 1rem;
+  padding: 2rem 2rem 1.8rem;
+  box-shadow: 0 10px 24px rgba(76, 8, 32, 0.2);
+  border: 1px solid rgba(230, 194, 0, 0.35);
+  text-align: center;
+  margin-bottom: 1.6rem;
+}
+
+.job-openings-kicker {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18rem;
+  text-transform: uppercase;
+  color: #f6d87e;
+}
+
+.job-openings-hero h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 3.8vw, 3rem);
+  color: #fff;
+}
+
+.job-openings-hero p {
+  max-width: 700px;
+  margin: 0.9rem auto 0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #f6ecd1;
+}
+
+.job-openings-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.job-opening-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 1rem;
+  box-shadow: 0 10px 28px rgba(74, 13, 35, 0.12);
+  border: 1px solid rgba(144, 12, 63, 0.1);
+  padding: 1.5rem;
+  color: #2f2228;
+}
+
+.job-opening-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem 1.2rem;
+  border-bottom: 1px solid rgba(144, 12, 63, 0.14);
+  padding-bottom: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.job-opening-label {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+  color: #8f6c2b;
+  font-weight: 700;
+}
+
+.job-opening-header h2 {
+  margin: 0;
+  color: #900C3F;
+  font-size: clamp(1.35rem, 2.8vw, 1.8rem);
+}
+
+.job-opening-date {
+  margin: 0;
+  color: #5d4550;
+  font-size: 0.95rem;
+}
+
+.job-opening-summary {
+  margin: 0 0 1rem;
+  color: #4a2d37;
+}
+
+.job-opening-card h3 {
+  color: #900C3F;
+  margin: 1rem 0 0.45rem;
+  font-size: 1.1rem;
+}
+
+.job-opening-card p,
+.job-opening-card li {
+  line-height: 1.7;
+}
+
+.job-opening-card ul {
+  margin: 0 0 0.8rem;
+  padding-left: 1.35rem;
+}
+
+.job-opening-contact {
+  margin-top: 1.2rem;
+}
+
+.job-opening-contact a {
+  color: #7f1038;
+  font-weight: 700;
+}
+
+.job-apply-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin: 0.8rem auto 0;
+  padding: 0.9rem 1.4rem;
+  border-radius: 0.8rem;
+  background: #e9d991;
+  color: #6d172d;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.2s ease;
+}
+
+.job-apply-button:hover,
+.job-apply-button:focus {
+  background: #f5e5a7;
+}
+
 @media (max-width: 900px) {
   .employee-portal-grid,
   .employee-portal-lower-grid,
@@ -864,6 +1000,15 @@ html, body {
 
   .employee-hiring-link {
     margin: 0.25rem auto 0;
+  }
+
+  .job-openings-main {
+    margin-top: 1.8rem;
+  }
+
+  .job-openings-hero,
+  .job-opening-card {
+    padding: 1.2rem;
   }
 }
 
@@ -1119,7 +1264,7 @@ html, body {
 /* Hero Section */
 .hero {
   position: relative;
-  background: linear-gradient(90deg, rgba(128,20,45,0.84) 58%, rgba(186,46,82,0.62) 82%, rgba(255,215,0,0.15) 100%), url(../public/young-colleagues-having-great-business-conversatio-2023-11-27-04-49-31-utc-1024x683.jpg) center/cover no-repeat;
+  background: linear-gradient(90deg, rgba(128,20,45,0.84) 58%, rgba(186,46,82,0.62) 82%, rgba(255,215,0,0.15) 100%), url(../public/successful-happy-business-team_53876-74892.avif) center/cover no-repeat;
   color: #fff;
   padding: 10.5rem 2rem 6.5rem 4rem;
   text-align: left;

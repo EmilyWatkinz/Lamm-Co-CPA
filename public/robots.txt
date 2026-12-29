@@ -1,3 +1,8 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /secure-upload
+Disallow: /pay-bill
+Disallow: /employee-portal
+
+Sitemap: https://lammcocpa.com/sitemap.xml

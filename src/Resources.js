@@ -178,17 +178,17 @@ function Resources() {
             </div>
           </article>
 
-          <article className="resource-card" id="tax-planning-2026">
-            <h2>Tax Planning 2026</h2>
+          <article className="resource-card" id="tax-planning-2027">
+            <h2>Tax Planning 2027</h2>
             <div className="tax-planning-layout">
               <img
                 src="/Tax Planning.webp"
-                alt="Tax Planning 2026"
+                alt="Tax Planning 2027"
                 className="resource-card-img tax-planning-img"
               />
               <div className="tax-planning-content">
                 <p className="resource-placeholder-text">
-                  At Lamm &amp; Co CPA, we&apos;re already looking ahead to <strong>tax planning for 2026</strong> to help you maximize savings and stay ahead of changing tax laws. Proactive planning is key to reducing your tax burden, whether you&apos;re an individual looking to optimize deductions or a business aiming to improve cash flow. Our experts will assess your financial situation, identify opportunities for tax efficiency, and develop a customized strategy to keep more of your hard-earned money. Don&apos;t wait until tax season - <strong>start planning now for a stress free 26!</strong>
+                  At Lamm &amp; Co CPA, we&apos;re already looking ahead to <strong>tax planning for 2027</strong> to help you maximize savings and stay ahead of changing tax laws. Proactive planning is key to reducing your tax burden, whether you&apos;re an individual looking to optimize deductions or a business aiming to improve cash flow. Our experts will assess your financial situation, identify opportunities for tax efficiency, and develop a customized strategy to keep more of your hard-earned money. Don&apos;t wait until tax season - <strong>start planning now for a stress free 27!</strong>
                 </p>
               </div>
             </div>

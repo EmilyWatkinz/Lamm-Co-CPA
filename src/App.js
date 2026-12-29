@@ -69,8 +69,10 @@ function App() {
                 <ul className="announcements-list">
                   <li>Get ready for the upcoming tax season starting in January.</li>
                   <li>We are excited to announce the opening of our new Boise location, expanding access to local support and services.</li>
-                  <li>Secure Document Upload is available 24/7 for current clients.</li>
-                  <li>Need help quickly? Email us at <a href="mailto:info@lammcocpa.com">info@lammcocpa.com</a>.</li>
+                  <li>
+                    Available positions for tax season are open now!{' '}
+                    <Link to="/job-openings" className="announcement-openings-link">Explore open positions now</Link>
+                  </li>
                 </ul>
               </div>
             </aside>
